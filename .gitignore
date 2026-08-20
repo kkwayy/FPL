@@ -1,0 +1,14 @@
+# Virtualenv
+.venv/
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+.claude/
+
+# Cached FPL/vaastav downloads (~19MB, re-fetched on demand)
+data/
+
+# Local run state
+*.log
